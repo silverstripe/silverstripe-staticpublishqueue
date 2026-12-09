@@ -19,7 +19,7 @@ You'll need to configure a cron job or equivalent to process the queue (if you h
 Which will ensure that the [`GenerateStaticCacheJob`](api:SilverStripe\StaticPublishQueue\Job\GenerateStaticCacheJob)s are processed quickly.
 
 Without further configuration, your site won't serve the static cache files.
-See [handling requests](handling_requests.md) for details on how to
+See [handling requests](03_handling-requests.md) for details on how to
 make sure you are passing through to the statically cached files.
 
 Out of the box, the publisher will create a simple `.php` file, which contains
